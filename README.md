@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://doren-portofolio.my.id"><img src="https://img.shields.io/badge/Portfolio-doren--portofolio.my.id-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://momendigital.id"><img src="https://img.shields.io/badge/Live_Product-MomenDigital.id-DB2777?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://momendigital.id"><img src="https://img.shields.io/badge/Live_Product-MomenDigital.id-DB2777?style=for-the-badge&logo=nextdotjs&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=sevolutiongroup-netizen&style=for-the-badge&color=F59E0B&label=Profile+Views" />
 </p>
 
@@ -19,20 +19,12 @@
 
 ## 🧑‍💻 About Me
 
-```ts
-const doren = {
-  role: "Full-Stack Developer",
-  location: "Indonesia 🇮🇩",
-  building: ["MomenDigital.id — online photobooth & digital invitations"],
-  stack: {
-    frontend: ["Next.js", "React", "Vue 3", "Tailwind CSS"],
-    backend: ["Node.js", "PostgreSQL", "Supabase", "REST API"],
-    devops: ["Docker", "Dokploy", "Cloudflare", "Linux home-lab"],
-  },
-  currentlyLearning: ["Event-grade WebRTC", "Observability", "AI-assisted workflows"],
-  funFact: "My production apps run on a self-hosted server at home 🏠",
-};
-```
+Full-stack developer from **Indonesia** focused on building fast, practical web products and running reliable self-hosted infrastructure.
+
+- 🔭 Currently building **[MomenDigital.id](https://momendigital.id)** — an online photobooth & interactive digital invitation platform
+- 🌱 Currently exploring **Event-grade WebRTC**, **Observability**, and **AI-assisted workflows**
+- 🏠 Fun fact: my production apps run on a **self-hosted Linux home-lab** (Docker, Dokploy, Cloudflare Tunnel & WAF)
+- 🌐 Portfolio: **[doren-portofolio.my.id](https://doren-portofolio.my.id)** · 📫 Reach me at **[hallo@momendigital.id](mailto:hallo@momendigital.id)**
 
 ## 🛠️ Tech Stack
 
