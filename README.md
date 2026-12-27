@@ -55,14 +55,14 @@ const doren = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sevolutiongroup-netizen&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevolutiongroup-netizen&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sevolutiongroup-netizen&theme=tokyonight" alt="GitHub Profile Details" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sevolutiongroup-netizen&theme=tokyonight&hide_border=true&background=0D1117" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sevolutiongroup-netizen&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sevolutiongroup-netizen&theme=tokyonight" alt="Top Languages" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sevolutiongroup-netizen&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" />
+  <img src="https://streak-stats.demolab.com?user=sevolutiongroup-netizen&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </p>
 
 ## 🐍 Contribution Snake Game
